@@ -15,4 +15,4 @@
 | Method | DELETE |
 | Route | /{favorite_id} |
 | Input | Path Variable : ```favorite_id: int``` |
-| Output | ```boolean``` |
+| Output | ```bool``` |
