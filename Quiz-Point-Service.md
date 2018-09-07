@@ -1,4 +1,4 @@
-## Quiz Point
+## Quiz Point Service
 
 **prefix :** ``` /quiz_points ```
 
