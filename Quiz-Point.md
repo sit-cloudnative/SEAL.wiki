@@ -1,6 +1,6 @@
 ## Quiz Point
 
-**prefix :** ``` /quiz_Point ```
+**prefix :** ``` /quiz_points ```
 
 | Label  |  Value  |
 |--------|---------|
