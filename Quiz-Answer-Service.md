@@ -1,4 +1,4 @@
-## Quiz Answer
+## Quiz Answer Service
 
 **prefix :** ``` /quiz_answers ```
 
