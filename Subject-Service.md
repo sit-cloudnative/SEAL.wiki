@@ -31,4 +31,11 @@
 | Method |  POST   |
 | Route  |    /    |
 | Input  |``` { code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String} ```|
-| Output |         |
+| Output |    -    |
+
+| Label  |  Value  |
+|--------|---------|
+| Method |  PUT    |
+| Route  |    /    |
+| Input  |``` { code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String} ```|
+| Output |    -    |
