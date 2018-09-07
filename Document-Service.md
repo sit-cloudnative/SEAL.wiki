@@ -15,4 +15,4 @@
 | Method | DELETE |
 | Route | /{document_id} |
 | Input | Path Variable : ```document_id: String``` |
-| Output | ```bool``` |
+| Output | ```boolean``` |
