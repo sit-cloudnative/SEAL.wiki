@@ -14,11 +14,11 @@
 | Output |``` { id : int, code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String, created_at : String, updated_at : String } ```|
 | Method |   GET   |
 | Route  |    /code/{subject_code}    |
-| Input  |    Path Variable : subject_code : String   |
+| Input  |    Path Variable : ```subject_code : String```   |
 | Output |``` { id : int, code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String, created_at : String, updated_at : String } ```|
 | Method |   GET   |
 | Route  |    /name/{subject_name}    |
-| Input  |    Path Variable : Subject_name : String   |
+| Input  |    Path Variable : ```Subject_name : String```   |
 | Output |``` [{ id : Integer, code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String, created_at : String, updated_at : String }] ```|
 | Method |  POST   |
 | Route  |    /    |
