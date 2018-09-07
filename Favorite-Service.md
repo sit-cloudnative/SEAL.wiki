@@ -1,0 +1,18 @@
+## Favorite Service
+
+**prefix :** ``` /favorites```
+
+| Label  |  Value  |
+|--------|---------|
+| Method | GET |
+| Route  | /user/{user_id} |
+| Input  | Path Variable : ```user_id : String``` |
+| Output |``` [{ id : int, subject_id : int }] ```|
+| Method | POST |
+| Route | / |
+| Input | Body : ```{ user_id: String, subject_id: int}``` |
+| Output | ```{ id: int, user_id: String, subject_id: int, created_at: String, updated_at: String}``` |
+| Method | DELETE |
+| Route | /{favorite_id} |
+| Input | Path Variable : ```favorite_id: int``` |
+| Output | ```boolean``` |
