@@ -22,7 +22,7 @@
 | Output |``` [{ id : Integer, code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String, created_at : String, updated_at : String }] ```|
 | Method |  POST   |
 | Route  |    /    |
-| Input  |``` Body : { code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String}```|
+| Input  |Body : ```{ code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String}```|
 | Output |``` { code : String, name : String, teacher_id : [String], lf_id : String, room : String, time_start : String, time_end : String, created_at : String, update_at : String} ```|
 | Method | PUT |
 | Route | /{subject_id} |
