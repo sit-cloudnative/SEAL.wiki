@@ -44,7 +44,7 @@
 | Method |  DELETE   |
 | Route  |    /{subject_id}    |
 | Input  | Path Variable : subject_id : int|
-| Output |    Boolean    |
+| Output |   ```bool```   |
 
 
 
