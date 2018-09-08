@@ -18,13 +18,14 @@
 | Output |``` [{ id : String, name : String, surname : String, role : [String], created_at : String, updated_at : String }] ```|
 | Method |   POST   |
 | Route  |    /    |
-| Input  |    Body : ``` { id : String, name : String, surname : String, role : [String] } ```    |
-| Output |    -    |
+| Input  |    Body : ``` { name : String, surname : String, role : [String] } ```    |
+| Output |    ``` { id : String, name : String, surname : String, role : [String], created_at : String, updated_at : String } ```    |
 | Method |   PUT   |
 | Route  |    /{user_id}    |
-| Input  |    Path Variable : ``` user_id : String ```  Body : ``` { id : String, name : String, surname : String, role : [String] } ```    |
-| Output |    -    |
+| Input  |    Path Variable : ``` user_id : String ``` |
+| | Body : ``` { name : String, surname : String, role : [String] } ```    |
+| Output |    ``` { id : String, name : String, surname : String, role : [String], created_at : String, updated_at : String } ```    |
 | Method |   DELETE   |
 | Route  |    /{user_id}    |
 | Input  |    Path Variable : ``` user_id : String ```    |
-| Output |    ``` boolean ```    |
+| Output |    ``` bool ```    |
