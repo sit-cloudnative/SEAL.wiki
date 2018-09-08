@@ -15,8 +15,8 @@
 | Method |   POST   |
 | Route  |    /    |
 | Input  |    Body : ``` { subject_id : int, path : String } ```    |
-| Output |    -    |
+| Output |    ``` { id : int, subject_id : int, path : String, created_at : String, updated_at : String } ```    |
 | Method |   DELETE   |
 | Route  |    /{video_id}    |
 | Input  |    Path Variable : ``` video_id : String ```    |
-| Output |    ``` boolean ```    |
+| Output |    ``` bool ```    |
