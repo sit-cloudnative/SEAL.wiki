@@ -36,4 +36,4 @@
 | Method |   DELETE   |
 | Route  |    /{ask_answer_id}    |
 | Input  |    Path Variable : ```ask_answer_id : String```    |
-| Output |``` bool ```|
+| Output |``` boolean ```|
