@@ -8,7 +8,6 @@
 | Route  |    /    |
 | Input  |    -    |
 | Output |``` [{ id : int, video_id : int, message : String, created_at : String, updated_at : String }] ```|
-||
 | Method |   GET   |
 | Route  |    /{report_video_id}    |
 | Input  |    Path Variable : ```report_video_id : String```    |
