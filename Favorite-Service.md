@@ -16,3 +16,14 @@
 | Route | /{favorite_id} |
 | Input | Path Variable : ```favorite_id: int``` |
 | Output | ```bool``` |
+
+## Database of favorites service
+Table Name: favorites
+
+| Column name |   Datatype   |
+|-------------|--------------|
+|     id      |    INT(11)   |
+|   user_id   | VARCHAR(255) |
+|  subject_id |    INT(11)   |
+|  create_at  | VARCHAR(255) |
+|  update_at  | VARCHAR(255) |
