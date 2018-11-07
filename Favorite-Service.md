@@ -15,7 +15,7 @@
 | Method | DELETE |
 | Route | /{favorite_id} |
 | Input | Path Variable : ```favorite_id: int``` |
-| Output | ```bool``` |
+| Output | ```boolean``` |
 
 ## Database of favorites service
 Table Name: favorites
