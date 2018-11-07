@@ -25,5 +25,5 @@ Table Name: favorites
 | pk |     id      |    INT(11)   |
 |    |   user_id   | VARCHAR(255) |
 |    |  subject_id |    INT(11)   |
-|    |  create_at  | VARCHAR(255) |
-|    |  update_at  | VARCHAR(255) |
+|    |  created_at  | VARCHAR(255) |
+|    |  updated_at  | VARCHAR(255) |
